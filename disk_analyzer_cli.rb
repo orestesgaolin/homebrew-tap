@@ -1,8 +1,8 @@
 class DiskAnalyzerCli < Formula
   desc "A CLI to analyze disk usage and identify large files and directories."
   homepage "https://github.com/orestesgaolin/dart_utilities"
-  url "https://github.com/orestesgaolin/dart_utilities/archive/refs/tags/disk_analyzer_cli-v1.1.1.tar.gz"
-  sha256 "dc65861fa2c61ad6dda326fff446d237cf0202ef4d38100aa3b75594a9662646"
+  url "https://github.com/orestesgaolin/dart_utilities/archive/refs/tags/disk_analyzer_cli-v2.0.0.tar.gz"
+  sha256 "3811ca0272fccd8c2c48a40c2ee6b6e409280a264423cf5a5f1ff4a03760f2b8"
   license "MIT"
 
   def install
@@ -16,10 +16,10 @@ class DiskAnalyzerCli < Formula
                     odie "disk_analyzer_cli is not supported on this platform"
                   end
 
-    binary_url = "https://github.com/orestesgaolin/dart_utilities/releases/download/disk_analyzer_cli-v1.1.1/#{binary_name}"
+    binary_url = "https://github.com/orestesgaolin/dart_utilities/releases/download/disk_analyzer_cli-v2.0.0/#{binary_name}"
     binary_sha256 = case binary_name
-                    when "disk_analyzer_cli_macos_arm64.zip" then "c8be37725190e8e0f94292c25949afa3e52113bbb999086dc8013a59238caba7"
-                    when "disk_analyzer_cli_linux_x64.zip" then "6482f82bfe91ad947b2f634fa8011ded8ae0d72a0852d9e7ba548ec294099a9e"
+                    when "disk_analyzer_cli_macos_arm64.zip" then "8550c18cec6c118e2969c78b521d1a8fdab030874f98f1c3329896b0bddeab82"
+                    when "disk_analyzer_cli_linux_x64.zip" then "4f9a52714b5646fccbce87bed13f500a4b8a4ba3577108c219693f997639a319"
                     end
 
     system "curl", "-L", binary_url, "-o", "#{buildpath}/disk_analyzer_cli.zip"
